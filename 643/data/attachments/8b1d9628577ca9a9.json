@@ -1,0 +1,13 @@
+{
+    "bookingid": 857,
+    "booking": {
+        "firstname": "Sheila",
+        "lastname": "Galloway",
+        "totalprice": 736,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-13",
+            "checkout": "2027-01-02"
+        }
+    }
+}

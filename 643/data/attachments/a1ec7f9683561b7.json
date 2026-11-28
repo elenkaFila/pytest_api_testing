@@ -1,0 +1,14 @@
+{
+    "bookingid": 858,
+    "booking": {
+        "firstname": "Aaron",
+        "lastname": "Nielsen",
+        "totalprice": 897,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-13",
+            "checkout": "2027-01-02"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}
