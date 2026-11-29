@@ -1,0 +1,14 @@
+{
+    "bookingid": 2603,
+    "booking": {
+        "firstname": "Brandy",
+        "lastname": "Schwartz",
+        "totalprice": 797,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-25",
+            "checkout": "2026-11-23"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

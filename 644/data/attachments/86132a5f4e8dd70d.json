@@ -1,0 +1,14 @@
+{
+    "bookingid": 2595,
+    "booking": {
+        "firstname": "Jennifer",
+        "lastname": "Aguilar",
+        "totalprice": 799,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-06-09",
+            "checkout": "2026-11-23"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "bookingid": 2592,
+    "booking": {
+        "firstname": "Joshua",
+        "lastname": "Butler",
+        "totalprice": 802,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-11-29",
+            "checkout": "2026-11-29"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
