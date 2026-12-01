@@ -1,0 +1,14 @@
+{
+    "bookingid": 2293,
+    "booking": {
+        "firstname": "Wanda",
+        "lastname": "Pena",
+        "totalprice": 383,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2027-01-02"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "bookingid": 2299,
+    "booking": {
+        "firstname": "Barbara",
+        "lastname": "Davis",
+        "totalprice": 522,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-15",
+            "checkout": "2027-01-02"
+        }
+    }
+}

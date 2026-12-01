@@ -1,0 +1,14 @@
+{
+    "bookingid": 2288,
+    "booking": {
+        "firstname": "Laura",
+        "lastname": "Moore",
+        "totalprice": 341,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-01",
+            "checkout": "2026-12-01"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
