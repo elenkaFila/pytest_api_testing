@@ -1,0 +1,13 @@
+{
+    "bookingid": 2524,
+    "booking": {
+        "firstname": "Zachary",
+        "lastname": "Burton",
+        "totalprice": 888,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-10",
+            "checkout": "2027-01-06"
+        }
+    }
+}
