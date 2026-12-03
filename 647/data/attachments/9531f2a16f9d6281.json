@@ -1,0 +1,14 @@
+{
+    "bookingid": 47633,
+    "booking": {
+        "firstname": "Katherine",
+        "lastname": "Gallagher",
+        "totalprice": 613,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-06-26",
+            "checkout": "2026-11-18"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
