@@ -1,0 +1,13 @@
+{
+    "bookingid": 3295,
+    "booking": {
+        "firstname": "Sean",
+        "lastname": "Buckley",
+        "totalprice": 800,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-24",
+            "checkout": "2026-12-25"
+        }
+    }
+}

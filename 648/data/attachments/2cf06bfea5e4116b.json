@@ -1,0 +1,14 @@
+{
+    "bookingid": 3288,
+    "booking": {
+        "firstname": "Carolyn",
+        "lastname": "Berger",
+        "totalprice": 639,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-24",
+            "checkout": "2026-11-17"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
