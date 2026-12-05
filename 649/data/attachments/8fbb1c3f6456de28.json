@@ -1,0 +1,14 @@
+{
+    "bookingid": 516,
+    "booking": {
+        "firstname": "Brittany",
+        "lastname": "Parks",
+        "totalprice": 201,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-14",
+            "checkout": "2026-12-24"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}

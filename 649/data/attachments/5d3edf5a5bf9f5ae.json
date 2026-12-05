@@ -1,0 +1,14 @@
+{
+    "bookingid": 475,
+    "booking": {
+        "firstname": "Gabriella",
+        "lastname": "Santiago",
+        "totalprice": 408,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-05",
+            "checkout": "2026-12-05"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "bookingid": 646,
+    "booking": {
+        "firstname": "Luis",
+        "lastname": "Cooper",
+        "totalprice": null,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-14",
+            "checkout": "2026-12-24"
+        },
+        "additionalneeds": "breakfast, pool, lunch"
+    }
+}
