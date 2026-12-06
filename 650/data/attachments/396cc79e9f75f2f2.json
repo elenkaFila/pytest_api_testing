@@ -1,0 +1,14 @@
+{
+    "bookingid": 4923,
+    "booking": {
+        "firstname": "Christina",
+        "lastname": "Jennings",
+        "totalprice": null,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-29",
+            "checkout": "2026-12-31"
+        },
+        "additionalneeds": "breakfast, pool, lunch"
+    }
+}
