@@ -1,0 +1,14 @@
+{
+    "bookingid": 2925,
+    "booking": {
+        "firstname": "Wayne",
+        "lastname": "Castro",
+        "totalprice": 987,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-03",
+            "checkout": "2027-01-15"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
