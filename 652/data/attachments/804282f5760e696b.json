@@ -1,0 +1,14 @@
+{
+    "bookingid": 3129,
+    "booking": {
+        "firstname": "Johnathan",
+        "lastname": "Gutierrez",
+        "totalprice": 295,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-09",
+            "checkout": "2026-12-09"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

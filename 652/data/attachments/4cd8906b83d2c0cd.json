@@ -1,0 +1,14 @@
+{
+    "bookingid": 3280,
+    "booking": {
+        "firstname": "Brian",
+        "lastname": "Martinez",
+        "totalprice": null,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-05",
+            "checkout": "2026-12-23"
+        },
+        "additionalneeds": "breakfast, pool, lunch"
+    }
+}
