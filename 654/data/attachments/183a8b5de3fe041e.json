@@ -1,0 +1,14 @@
+{
+    "bookingid": 3974,
+    "booking": {
+        "firstname": "Lisa",
+        "lastname": "Rogers",
+        "totalprice": null,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-02",
+            "checkout": "2026-12-24"
+        },
+        "additionalneeds": "breakfast, pool, lunch"
+    }
+}

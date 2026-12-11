@@ -1,0 +1,14 @@
+{
+    "bookingid": 3860,
+    "booking": {
+        "firstname": "April",
+        "lastname": "Robinson",
+        "totalprice": 523,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-02",
+            "checkout": "2026-12-24"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}
