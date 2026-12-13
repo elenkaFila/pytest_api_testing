@@ -1,0 +1,14 @@
+{
+    "bookingid": 1844,
+    "booking": {
+        "firstname": "Allison",
+        "lastname": "Jenkins",
+        "totalprice": 783,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-13",
+            "checkout": "2026-12-13"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "bookingid": 1925,
+    "booking": {
+        "firstname": "Jacob",
+        "lastname": "Woods",
+        "totalprice": 398,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-05",
+            "checkout": "2027-01-06"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

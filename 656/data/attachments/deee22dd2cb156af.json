@@ -1,0 +1,14 @@
+{
+    "bookingid": 1994,
+    "booking": {
+        "firstname": "Jacob",
+        "lastname": "Woods",
+        "totalprice": null,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-05",
+            "checkout": "2027-01-06"
+        },
+        "additionalneeds": "breakfast, pool, lunch"
+    }
+}
