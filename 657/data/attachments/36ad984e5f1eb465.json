@@ -1,0 +1,13 @@
+{
+    "bookingid": 4070,
+    "booking": {
+        "firstname": "Tina",
+        "lastname": "Baird",
+        "totalprice": 546,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-10",
+            "checkout": "2027-01-19"
+        }
+    }
+}
