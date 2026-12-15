@@ -1,0 +1,14 @@
+{
+    "bookingid": 3077,
+    "booking": {
+        "firstname": "Madison",
+        "lastname": "Mcclain",
+        "totalprice": 652,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-15",
+            "checkout": "2026-12-15"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
