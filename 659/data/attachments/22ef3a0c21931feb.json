@@ -1,0 +1,14 @@
+{
+    "bookingid": 3601,
+    "booking": {
+        "firstname": "Teresa",
+        "lastname": "Zamora",
+        "totalprice": 561,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-16",
+            "checkout": "2026-12-16"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

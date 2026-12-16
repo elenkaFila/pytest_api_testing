@@ -1,0 +1,13 @@
+{
+    "bookingid": 3628,
+    "booking": {
+        "firstname": "Elizabeth",
+        "lastname": "Gallagher",
+        "totalprice": 556,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-21",
+            "checkout": "2027-01-03"
+        }
+    }
+}

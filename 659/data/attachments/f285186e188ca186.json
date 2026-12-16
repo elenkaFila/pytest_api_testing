@@ -1,0 +1,14 @@
+{
+    "bookingid": 3614,
+    "booking": {
+        "firstname": "Vanessa",
+        "lastname": "Jones",
+        "totalprice": 314,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2027-01-03"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

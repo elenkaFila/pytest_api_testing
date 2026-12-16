@@ -1,0 +1,14 @@
+{
+    "bookingid": 3634,
+    "booking": {
+        "firstname": "Margaret",
+        "lastname": "King",
+        "totalprice": 121,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-21",
+            "checkout": "2027-01-03"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}

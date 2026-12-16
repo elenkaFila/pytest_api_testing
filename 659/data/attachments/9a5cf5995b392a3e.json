@@ -1,0 +1,14 @@
+{
+    "bookingid": 3616,
+    "booking": {
+        "firstname": "Gina",
+        "lastname": "Phillips",
+        "totalprice": 876,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-21",
+            "checkout": "2026-12-05"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
