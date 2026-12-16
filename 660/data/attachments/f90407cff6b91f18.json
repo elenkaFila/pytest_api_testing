@@ -1,0 +1,14 @@
+{
+    "bookingid": 4255,
+    "booking": {
+        "firstname": "Sandra",
+        "lastname": "Ruiz",
+        "totalprice": 599,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-12",
+            "checkout": "2027-01-23"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}
