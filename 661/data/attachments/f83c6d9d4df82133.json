@@ -1,0 +1,14 @@
+{
+    "bookingid": 175,
+    "booking": {
+        "firstname": "Anna",
+        "lastname": "Whitney",
+        "totalprice": 998,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-17",
+            "checkout": "2026-12-17"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
