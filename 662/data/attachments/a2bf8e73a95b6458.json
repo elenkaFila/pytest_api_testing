@@ -1,0 +1,14 @@
+{
+    "bookingid": 4580,
+    "booking": {
+        "firstname": "Michael",
+        "lastname": "Vasquez",
+        "totalprice": 312,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-08",
+            "checkout": "2026-11-28"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

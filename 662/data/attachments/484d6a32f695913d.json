@@ -1,0 +1,13 @@
+{
+    "bookingid": 4591,
+    "booking": {
+        "firstname": "Rebecca",
+        "lastname": "Fisher",
+        "totalprice": 300,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-08",
+            "checkout": "2026-12-30"
+        }
+    }
+}

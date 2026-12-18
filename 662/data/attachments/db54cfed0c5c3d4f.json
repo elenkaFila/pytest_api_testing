@@ -1,0 +1,14 @@
+{
+    "bookingid": 4575,
+    "booking": {
+        "firstname": "Kimberly",
+        "lastname": "King",
+        "totalprice": 627,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2026-12-30"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
