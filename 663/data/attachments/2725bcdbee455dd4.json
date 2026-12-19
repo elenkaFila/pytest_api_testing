@@ -1,0 +1,14 @@
+{
+    "bookingid": 3103,
+    "booking": {
+        "firstname": "Mercedes",
+        "lastname": "Jones",
+        "totalprice": 995,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "0NaN-aN-aN"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "bookingid": 3107,
+    "booking": {
+        "firstname": "Richard",
+        "lastname": "Malone",
+        "totalprice": 181,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-26",
+            "checkout": "2026-12-16"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "firstname": "Amy",
+    "lastname": "Bentley",
+    "totalprice": 993,
+    "depositpaid": false,
+    "bookingdates": {
+        "checkin": "2026-12-26",
+        "checkout": "2027-01-02"
+    },
+    "additionalneeds": "breakfast, pool, lunch"
+}

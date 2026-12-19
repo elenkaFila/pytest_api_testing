@@ -1,0 +1,14 @@
+{
+    "bookingid": 3112,
+    "booking": {
+        "firstname": "Craig",
+        "lastname": "Diaz",
+        "totalprice": 259,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-26",
+            "checkout": "2027-01-02"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}
