@@ -1,0 +1,14 @@
+{
+    "bookingid": 4216,
+    "booking": {
+        "firstname": "Robert",
+        "lastname": "Wagner",
+        "totalprice": 828,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-25",
+            "checkout": "2027-01-24"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}

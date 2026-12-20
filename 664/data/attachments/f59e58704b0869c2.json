@@ -1,0 +1,14 @@
+{
+    "bookingid": 4211,
+    "booking": {
+        "firstname": "Laura",
+        "lastname": "Lang",
+        "totalprice": 871,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2027-01-24"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
