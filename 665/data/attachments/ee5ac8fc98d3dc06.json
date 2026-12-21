@@ -1,0 +1,14 @@
+{
+    "bookingid": 3612,
+    "booking": {
+        "firstname": "Lori",
+        "lastname": "Tran",
+        "totalprice": 264,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-21",
+            "checkout": "2026-12-21"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
