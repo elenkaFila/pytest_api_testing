@@ -1,0 +1,14 @@
+{
+    "bookingid": 105,
+    "booking": {
+        "firstname": "Nicholas",
+        "lastname": "Webb",
+        "totalprice": 499,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-07",
+            "checkout": "2027-01-03"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
