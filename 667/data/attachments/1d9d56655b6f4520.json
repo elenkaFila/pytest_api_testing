@@ -1,0 +1,14 @@
+{
+    "bookingid": 4224,
+    "booking": {
+        "firstname": "Amanda",
+        "lastname": "Holden",
+        "totalprice": 343,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "0NaN-aN-aN"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

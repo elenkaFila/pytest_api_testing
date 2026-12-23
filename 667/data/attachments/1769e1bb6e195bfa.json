@@ -1,0 +1,13 @@
+{
+    "bookingid": 4250,
+    "booking": {
+        "firstname": "Derek",
+        "lastname": "Ayala",
+        "totalprice": 380,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-16",
+            "checkout": "2027-01-17"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "bookingid": 4428,
+    "booking": {
+        "firstname": "Elizabeth",
+        "lastname": "Reyes",
+        "totalprice": null,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-16",
+            "checkout": "2027-01-17"
+        },
+        "additionalneeds": "breakfast, pool, lunch"
+    }
+}
