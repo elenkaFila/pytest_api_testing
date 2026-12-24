@@ -1,0 +1,11 @@
+{
+    "firstname": "Joshua",
+    "lastname": "Gregory",
+    "totalprice": null,
+    "depositpaid": false,
+    "bookingdates": {
+        "checkin": "2027-01-19",
+        "checkout": "2027-01-25"
+    },
+    "additionalneeds": "breakfast, pool, lunch"
+}

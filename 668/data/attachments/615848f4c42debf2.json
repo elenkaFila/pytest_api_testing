@@ -1,0 +1,14 @@
+{
+    "bookingid": 2359,
+    "booking": {
+        "firstname": "John",
+        "lastname": "Cox",
+        "totalprice": 766,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-19",
+            "checkout": "2027-01-25"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}

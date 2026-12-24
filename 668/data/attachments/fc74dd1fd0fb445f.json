@@ -1,0 +1,14 @@
+{
+    "bookingid": 2315,
+    "booking": {
+        "firstname": "Julie",
+        "lastname": "Kelly",
+        "totalprice": 174,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-19",
+            "checkout": "2026-12-19"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

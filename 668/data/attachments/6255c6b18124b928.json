@@ -1,0 +1,13 @@
+{
+    "bookingid": 2349,
+    "booking": {
+        "firstname": "Brittney",
+        "lastname": "Lindsey",
+        "totalprice": 503,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-19",
+            "checkout": "2027-01-25"
+        }
+    }
+}
