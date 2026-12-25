@@ -1,0 +1,14 @@
+{
+    "bookingid": 755,
+    "booking": {
+        "firstname": "Breanna",
+        "lastname": "Hughes",
+        "totalprice": 823,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2027-01-21"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

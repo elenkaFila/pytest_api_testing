@@ -1,0 +1,14 @@
+{
+    "bookingid": 788,
+    "booking": {
+        "firstname": "Melvin",
+        "lastname": "Guerrero",
+        "totalprice": 836,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-20",
+            "checkout": "2027-01-21"
+        },
+        "additionalneeds": "breakfast, pool"
+    }
+}

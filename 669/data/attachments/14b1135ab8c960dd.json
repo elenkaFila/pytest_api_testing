@@ -1,0 +1,11 @@
+{
+    "firstname": "Sheila",
+    "lastname": "Reed",
+    "totalprice": null,
+    "depositpaid": false,
+    "bookingdates": {
+        "checkin": "2027-01-20",
+        "checkout": "2027-01-21"
+    },
+    "additionalneeds": "pool"
+}

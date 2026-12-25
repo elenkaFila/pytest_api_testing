@@ -1,0 +1,14 @@
+{
+    "bookingid": 748,
+    "booking": {
+        "firstname": "Lee",
+        "lastname": "Lopez",
+        "totalprice": 855,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-07-15",
+            "checkout": "2026-12-09"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
