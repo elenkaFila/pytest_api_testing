@@ -1,0 +1,14 @@
+{
+    "bookingid": 3004,
+    "booking": {
+        "firstname": "Thomas",
+        "lastname": "Valencia",
+        "totalprice": 466,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-07-01",
+            "checkout": "2026-12-14"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

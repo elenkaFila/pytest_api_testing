@@ -1,0 +1,14 @@
+{
+    "bookingid": 3022,
+    "booking": {
+        "firstname": "Joshua",
+        "lastname": "Cannon",
+        "totalprice": 769,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-28",
+            "checkout": "2026-12-14"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
