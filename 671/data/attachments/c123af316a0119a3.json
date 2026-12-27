@@ -1,0 +1,14 @@
+{
+    "bookingid": 3045,
+    "booking": {
+        "firstname": "Amanda",
+        "lastname": "Newman",
+        "totalprice": 483,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2027-01-09"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
