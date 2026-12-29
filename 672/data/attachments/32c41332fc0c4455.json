@@ -1,0 +1,14 @@
+{
+    "bookingid": 2204,
+    "booking": {
+        "firstname": "Kendra",
+        "lastname": "Hatfield",
+        "totalprice": 162,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-25",
+            "checkout": "2027-02-03"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

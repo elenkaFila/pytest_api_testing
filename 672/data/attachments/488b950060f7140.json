@@ -1,0 +1,13 @@
+{
+    "bookingid": 2129,
+    "booking": {
+        "firstname": "John",
+        "lastname": "Thompson",
+        "totalprice": 657,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-25",
+            "checkout": "2027-02-03"
+        }
+    }
+}
