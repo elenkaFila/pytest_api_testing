@@ -1,0 +1,14 @@
+{
+    "bookingid": 2673,
+    "booking": {
+        "firstname": "Gary",
+        "lastname": "Moreno",
+        "totalprice": 468,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2027-01-15",
+            "checkout": "2027-01-15"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}

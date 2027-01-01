@@ -1,0 +1,14 @@
+{
+    "bookingid": 2608,
+    "booking": {
+        "firstname": "Mark",
+        "lastname": "Smith",
+        "totalprice": 767,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2027-01-01",
+            "checkout": "2027-01-01"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
